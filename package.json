@@ -1,0 +1,29 @@
+{
+  "name": "cinex-demo-signin-concessions",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Playwright demo: Sign-in (CINEX-38) + Concessions/Dulcería (CINEX-37) → Xray",
+  "scripts": {
+    "test": "playwright test",
+    "test:signin": "playwright test tests/signin.spec.ts --workers=1",
+    "test:signin:headed": "playwright test tests/signin.spec.ts --headed --workers=1",
+    "test:signin:chrome": "playwright test tests/signin.spec.ts --project=chromium --workers=1",
+    "test:concessions": "playwright test tests/concessions.spec.ts --workers=1",
+    "test:concessions:headed": "playwright test tests/concessions.spec.ts --headed --workers=1",
+    "test:concessions:pay": "CINEX_ALLOW_PAY=1 playwright test tests/concessions.spec.ts --project=chromium --headed --workers=1",
+    "test:concessions:chrome": "playwright test tests/concessions.spec.ts --project=chromium --workers=1",
+    "test:demo": "playwright test tests/signin.spec.ts tests/concessions.spec.ts --workers=1",
+    "test:demo:headed": "playwright test tests/signin.spec.ts tests/concessions.spec.ts --headed --workers=1",
+    "test:ui": "playwright test --ui",
+    "report": "playwright show-report",
+    "browsers:install": "playwright install chromium firefox webkit",
+    "xray:import": "node scripts/xray-import.mjs",
+    "mailosaur:wait-cinex": "node scripts/wait-cinex-email.mjs"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.56.0",
+    "dotenv": "^16.4.7",
+    "mailosaur": "^11.1.1",
+    "typescript": "^5.9.0"
+  }
+}
