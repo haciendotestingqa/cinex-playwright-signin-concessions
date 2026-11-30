@@ -1,5 +1,11 @@
 # Cinex demo — Sign-in + Concessions (Playwright → Xray)
 
+[![Playwright](https://img.shields.io/badge/Playwright-E2E-2EAD33?logo=playwright&logoColor=white)](https://playwright.dev/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5.x-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![Xray](https://img.shields.io/badge/Jira%20Xray-test%20executions-0052CC?logo=jira&logoColor=white)](https://www.getxray.app/)
+
+**Built by** [@haciendotestingqa](https://github.com/haciendotestingqa)
+
 Portfolio demo for **Cinex WEB** automation.  
 It covers only the two Jira/Xray Test Executions that best represent the authenticated purchase funnel:
 
